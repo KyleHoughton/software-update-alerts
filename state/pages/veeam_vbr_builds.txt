@@ -2,7 +2,7 @@ Veeam Support Knowledge Base
 Build Numbers and Versions of Veeam Backup & Replication
 BACK TO KB LIST
 Veeam Backup & Replication | 5.0 | 6.1 | 6.5 | 7.0 | 8.0 | 9.0 | 9.5 | 10 | 11 | 12 | 12.1 | 12.2 | 12.3 | 12.3.1 | 12.3.2 | 13 | 13.1
-Veeam Cloud Connect | 8.0 | 9.0 | 9.5 | 11 | 12 | 12.2 | 12.3 | 12.3.2 | 13
+Veeam Cloud Connect | 8.0 | 9.0 | 9.5 | 11 | 12 | 12.2 | 12.3 | 12.3.2 | 13 | 13.2
 Get weekly article updates
 Cheers for trusting us with the spot in your mailbox!
 Now you’re less likely to miss what’s been brewing in our knowledge base with this weekly digest
@@ -14,6 +14,7 @@ My Account Portal - Product Downloads
 Latest Downloads Page
 Veeam Backup & Replication — What's New PDF
 Veeam Backup & Replication 13 Releases
+Veeam Backup & Replication 13.2
 Veeam Backup & Replication 13.1.2
 Veeam Backup & Replication 13.1.1
 Veeam Backup & Replication 13.1
@@ -160,6 +161,7 @@ Related Articles
 ├ Build Numbers and Versions of Veeam Plug-In for Verge OS
 ├ Build Numbers and Versions of Veeam Plug-In for Xen
 ├ Build Numbers and Versions of Veeam Plug-In for KubeVirt
+├ Build Numbers and Versions of Veeam Plug-In for OpenStack
 ├ Build Numbers and Versions of Veeam Plug-In for AWS
 ├ Build Numbers and Versions of Veeam Plug-In for Microsoft Azure
 └ Build Numbers and Versions of Veeam Plug-In for Google Cloud
