@@ -1,7 +1,7 @@
 Veeam Support Knowledge Base
 Build Numbers and Versions of Veeam Backup & Replication
 BACK TO KB LIST
-Veeam Backup & Replication | 5.0 | 6.1 | 6.5 | 7.0 | 8.0 | 9.0 | 9.5 | 10 | 11 | 12 | 12.1 | 12.2 | 12.3 | 12.3.1 | 12.3.2 | 13 | 13.1
+Veeam Backup & Replication | 5.0 | 6.1 | 6.5 | 7.0 | 8.0 | 9.0 | 9.5 | 10 | 11 | 12 | 12.1 | 12.2 | 12.3 | 12.3.1 | 12.3.2 | 13 | 13.1 | 13.2
 Veeam Cloud Connect | 8.0 | 9.0 | 9.5 | 11 | 12 | 12.2 | 12.3 | 12.3.2 | 13 | 13.2
 Get weekly article updates
 Cheers for trusting us with the spot in your mailbox!
