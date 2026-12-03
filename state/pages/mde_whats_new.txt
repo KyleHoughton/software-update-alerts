@@ -10,6 +10,12 @@ This article describes Microsoft Defender for Endpoint features that are in prev
 For recent releases of Microsoft Defender for Endpoint, including build numbers, improvements, and fixes, see Microsoft Defender for Endpoint release notes.
 Learn more about Preview features.
 Type Feature Preview/GA Description
+Microsoft Defender support for Linux Desktops
+Microsoft Defender for Endpoint now extends support to Linux desktops . All Linux distributions currently supported on servers are also supported on Linux desktops. Deployment methods and security capabilities remain consistent across both Linux servers and desktops. For details on licensing and supported distributions, see prerequisites for Microsoft Defender on Linux
+Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and above
+Tamper protection in audit mode for Linux
+Detects and alerts on unauthorized modifications to Defender configurations, files, directories, processes, and services, including attempts by root users. Tampering activity is surfaced through alerts, the device timeline, and Advanced Hunting without blocking the activity.
+Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and later. Tamper protection in audit mode will be enabled by default, with a gradual rollout beginning in early December 2026.
 Domain filter in device inventory portal
 You can now filter devices by their Active Directory domain in the device inventory. This makes it easier to narrow the inventory to devices belonging to a specific domain for investigation and device management. For more information, see Device inventory field and filter reference.
 Server-side filtering for export assessment APIs
@@ -34,7 +40,6 @@ Vulnerability assessment for Microsoft Store applications
 Vulnerability assessment for applications installed via the Microsoft Store is now generally available. Defender Vulnerability Management detects supported Microsoft Store applications, adds them to the software inventory, and assesses them for vulnerabilities. Coverage is currently limited to a select set of commonly used applications. Use the Software evidence area on the software page to view the file path for the vulnerable application, along with a suggested query showing the vulnerable app, version, and file location.
 Microsoft Defender for Endpoint plug-in support for WSL containers (WSLc)
 Extend Microsoft Defender for Endpoint protection to workloads running in WSL containers (WSLc). Gain visibility into WSL container activity through device inventory, alerts, incidents, device timeline, and Advanced Hunting, helping security teams investigate and respond to threats across both Windows and Linux workloads. MDE plugin version 2.26.921.1.
-Microsoft Defender support for Linux Desktops
 Microsoft Defender for Endpoint now extends support to Linux desktops (Public Preview). All Linux distributions currently supported on servers are also supported on Linux desktops. Deployment methods and security capabilities remain consistent across both Linux servers and desktops. For details on licensing and supported distributions, see prerequisites for Microsoft Defender on Linux
 Build 101.26072.0017
 Release version 20.126072.17.0 released: See enhancements and features for this release.
@@ -54,8 +59,6 @@ Memory Scan extends Microsoft Defender for Endpoint protection capabilities on L
 Available in Defender version 101.26071.0005 or later in Insiders-slow channel.
 Extend Microsoft Defender for Endpoint protection to workloads running in WSL containers (WSLc). Gain visibility into WSL container activity through device inventory, alerts, incidents, device timeline, and Advanced Hunting, helping security teams investigate and respond to threats across both Windows and Linux workloads.
 Available in Public Preview. To enroll, complete the registration form.
-Tamper protection in audit mode for Linux
-Detects and alerts on unauthorized modifications to Defender configurations, files, directories, processes, and services, including attempts by root users. Tampering activity is surfaced through alerts, the device timeline, and Advanced Hunting without blocking the activity.
 Available in Microsoft Defender for Endpoint on Linux version 101.26072.0004 or later in Insiders-slow channel.
 Offboarding API support for Linux
 Enables organizations to automate the offboarding of Linux servers from Microsoft Defender for Endpoint through the Offboard machine API, simplifying device lifecycle management at scale.
