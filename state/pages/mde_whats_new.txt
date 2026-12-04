@@ -10,12 +10,18 @@ This article describes Microsoft Defender for Endpoint features that are in prev
 For recent releases of Microsoft Defender for Endpoint, including build numbers, improvements, and fixes, see Microsoft Defender for Endpoint release notes.
 Learn more about Preview features.
 Type Feature Preview/GA Description
+Release - macOS
+Build 101.26102.0009
+Release version 20.126102.9.0 released: See enhancements and features for this release.
 Microsoft Defender support for Linux Desktops
 Microsoft Defender for Endpoint now extends support to Linux desktops . All Linux distributions currently supported on servers are also supported on Linux desktops. Deployment methods and security capabilities remain consistent across both Linux servers and desktops. For details on licensing and supported distributions, see prerequisites for Microsoft Defender on Linux
 Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and above
 Tamper protection in audit mode for Linux
 Detects and alerts on unauthorized modifications to Defender configurations, files, directories, processes, and services, including attempts by root users. Tampering activity is surfaced through alerts, the device timeline, and Advanced Hunting without blocking the activity.
 Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and later. Tamper protection in audit mode will be enabled by default, with a gradual rollout beginning in early December 2026.
+Memory scan for Linux
+Memory Scan extends Microsoft Defender for Endpoint protection capabilities on Linux by enabling inspection of process memory for known malicious behaviours and memory-resident threats, providing an additional layer of protection against advanced attacks. Memory-resident threats are increasingly challenging for security teams because they can execute directly in memory with little or no footprint on disk, making them more difficult to detect using traditional file-based scanning techniques. Memory Scan helps improve visibility into these threats and strengthens protection against sophisticated attack methods such as in-memory malware and malicious code injection.
+Available in Defender version 101.26071.0005 or later.
 Domain filter in device inventory portal
 You can now filter devices by their Active Directory domain in the device inventory. This makes it easier to narrow the inventory to devices belonging to a specific domain for investigation and device management. For more information, see Device inventory field and filter reference.
 Server-side filtering for export assessment APIs
@@ -24,7 +30,6 @@ Preview features page
 Turn certain Defender for Endpoint public preview features on or off per feature. For more information, see Manage individual preview features in Microsoft Defender for Endpoint.
 Embedded offboarding with the Defender deployment tool for Windows
 As with embedded onboarding, a key is required to run the tool, you can set an expiry date for the package, and you can download the package as an .exe or .zip file. Track the offboarding packages you create on the Deployment packages page. For more information, see Offboard devices by using the Defender deployment tool.
-Release - macOS
 Build 101.26092.0012
 Release version 20.126092.12.0 released: See enhancements and features for this release.
 Local AI agent discovery on Windows and macOS
@@ -54,8 +59,6 @@ Four new recommendations are available for AI-Readiness:
 The AI-Readiness collection also includes two existing recommendations:
 - Reduce unnecessary internet exposure on internet-facing devices: Helps identify and remediate devices that are unnecessarily accessible from the public internet.
 - Protect the startup process with Secure Boot: Helps ensure that devices start by using trusted firmware and software.
-Memory scan for Linux
-Memory Scan extends Microsoft Defender for Endpoint protection capabilities on Linux by enabling inspection of process memory for known malicious behaviours and memory-resident threats, providing an additional layer of protection against advanced attacks. Memory-resident threats are increasingly challenging for security teams because they can execute directly in memory with little or no footprint on disk, making them more difficult to detect using traditional file-based scanning techniques. Memory Scan helps improve visibility into these threats and strengthens protection against sophisticated attack methods such as in-memory malware and malicious code injection.
 Available in Defender version 101.26071.0005 or later in Insiders-slow channel.
 Extend Microsoft Defender for Endpoint protection to workloads running in WSL containers (WSLc). Gain visibility into WSL container activity through device inventory, alerts, incidents, device timeline, and Advanced Hunting, helping security teams investigate and respond to threats across both Windows and Linux workloads.
 Available in Public Preview. To enroll, complete the registration form.
@@ -269,4 +272,4 @@ Was this page helpful?
 Need help with this topic?
 Want to try using Ask Learn to clarify or guide you through this topic?
 Additional resources
-Last updated on 2026-11-16
+Last updated on 2026-12-04
