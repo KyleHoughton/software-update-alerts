@@ -138,8 +138,8 @@ Device management
 Maintenance windows for operating system and driver updates on Windows
 Microsoft Intune now supports maintenance windows for operating system and driver updates on Windows devices. You can choose which update operations run during a window and configure its start date, time, duration, and repeat schedule. To create a profile, go to Devices > Manage devices > Maintenance windows > Create profile. These controls help you schedule update activity during planned maintenance periods.
 For more information, see Policy CSP - Update.
-Configure evaluation frequency for custom compliance scripts on Windows and macOS
-Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows and macOS devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.
+Configure evaluation frequency for custom compliance scripts on Windows
+Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.
 Manage Windows Server devices with Microsoft Intune (Insider preview)
 Windows Server management in Microsoft Intune is for testing and evaluation in nonproduction environments only. Microsoft doesn't support production use of Windows Server management in Intune.
 Microsoft Intune now includes management for eligible Windows Server Insider preview builds. Use familiar Intune workflows to manage Windows Server devices alongside Windows devices.
