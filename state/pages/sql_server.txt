@@ -58,24 +58,24 @@ Latest updates available for currently supported versions of SQL Server
 Each of the following links provides information for all of the applicable products and technologies.
 Version Latest service pack Latest GDR Latest cumulative update
 - Build information
-(17.0.1155.3 - November 2026)
+(17.0.1165.4 - December 2026)
 (17.0.5065.9 - November 2026)
-CU10 + GDR for 2025
-(17.0.5045.3 - November 2026)
-(16.0.1220.3 - November 2026)
+CU11 + GDR for 2025
+(17.0.5075.4 - December 2026)
+(16.0.1230.4 - December 2026)
 (16.0.4325.4 - November 2026)
-CU27 + GDR for 2022
-(16.0.4315.2 - November 2026)
-(15.0.2210.4 - November 2026)
+CU28 + GDR for 2022
+(16.0.4335.5 - December 2026)
+(15.0.2220.5 - December 2026)
 (15.0.4430.1 - February 2025)
 CU32 + GDR for 2019
-(15.0.4510.2 - November 2026)
+(15.0.4520.7 - December 2026)
 Azure Connect feature pack
 (14.0.3490.10 - March 2025)
-(14.0.2150.2 - November 2026)
+(14.0.2160.6 - December 2026)
 (14.0.3456.2 - September 2022)
 CU31 + GDR for 2017
-(14.0.3570.2 - November 2026)
+(14.0.3580.5 - December 2026)
 (13.0.7000.253 - May 2022)
 (13.0.6300.2 - September 2021)
 (13.0.5026.0 - April 2018)
@@ -162,6 +162,7 @@ CU10 for 2008 RTM
 (10.00.1835.00 - March 2010)
 SQL Server complete version list tables
 Build number or version Service pack Update Knowledge Base number Release date
+December 08, 2026
 November 12, 2026
 November 10, 2026
 October 22, 2026

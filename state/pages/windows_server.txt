@@ -28,7 +28,7 @@ Windows Server 2025 (OS build 26100)
 Servicing optionUpdate typeAvailability dateBuildKB article
 Windows Server 2022 (OS build 20348)
 Windows Server 2019 (OS build 17763)
-Windows Server 2016 (OS build 14393) - End of updates
+Windows Server 2016 (OS build 14393)
 Windows Server hotpatch calendar
 View a calendar of hotpatch updates for Windows Server 2025 and Windows Server 2022. With hotpatching, devices receive a baseline cumulative update the first month of each quarter in the calendar year. A restart is required to install that baseline update. During the next two months, devices receive a hotpatch update, which includes only security updates and can be installed without a restart.
 For details on what is included in each update, see Release notes for Hotpatch on Windows Server 2025 Datacenter Azure Edition.
@@ -39,4 +39,4 @@ Calendar year 2025
 Calendar year 2024
 For details on what is included in each update, see Release notes for Hotpatch in Azure Automanage for Windows Server 2022.
 Additional resources
-Last updated on 2026-11-19
+Last updated on 2026-12-09

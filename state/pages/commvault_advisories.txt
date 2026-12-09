@@ -49,6 +49,8 @@ QAPI stack-based buffer overflow
 Network messaging layer decompression resource exhaustion
 Node.js Security Update
 eMudhra CA Certificate Compromise
+CVE-2026-114938
+CVE-2026-136543
 Red Hat Enterprise Linux (RHEL) Malicious Injection Vulnerability
 Apache Struts 2 Vulnerability
 Heap Based Buffer Overflow Vulnerability in cURL
