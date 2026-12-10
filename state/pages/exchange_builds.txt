@@ -28,6 +28,9 @@ Exchange Server SE
 The table in this section provides build numbers and general release dates for each version of Microsoft Exchange Server SE.
 Product name Release date Build number
 (short format) Build number
+Exchange Server SE CU1 Dec26SU
+December 10, 2026
+Exchange Server SE CU1
 Exchange Server SE RTM Dec26SU
 December 8, 2026
 Exchange Server SE RTM Nov26SU
@@ -522,4 +525,4 @@ Exchange Server 4.0 SP2
 Exchange Server 4.0 SP1
 Exchange Server 4.0 Standard Edition
 Additional resources
-Last updated on 2026-12-03
+Last updated on 2026-12-08
