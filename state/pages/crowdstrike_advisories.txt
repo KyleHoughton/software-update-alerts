@@ -51,13 +51,13 @@ Election Security
 Cyber SuperIntelligence Lab
 Cyber SI Research Hub
 Why CrowdStrike
+CrowdStrike vs The Competition
 Industry Recognition
 Customer Stories
-CrowdStrike vs The Competition
-Compliance & Certifications
 2026 Global Threat Report
 2026 Threat Hunting Report New
 AI Security Hub
+Critical CVE Resource Center
 Training & Education
 CrowdStrike University
 Cybersecurity 101
@@ -66,6 +66,7 @@ Tech Hub Product Videos
 Fal.Con Las Vegas
 Resource Library
 CrowdCast Webinars
+Compliance and Certifications
 Falcon Go Simplified cybersecurity — install AI-powered antivirus to protect your business from ransomware and breaches.
 Falcon Pro Comprehensive cybersecurity — deploy rapidly with simplified policy enforcement & comprehensive cybersecurity solutions.
 Falcon Enterprise Unified endpoint security — unify security with AI-powered endpoint protection and real-time threat detection.
