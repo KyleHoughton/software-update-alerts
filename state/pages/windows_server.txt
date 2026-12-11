@@ -39,4 +39,4 @@ Calendar year 2025
 Calendar year 2024
 For details on what is included in each update, see Release notes for Hotpatch in Azure Automanage for Windows Server 2022.
 Additional resources
-Last updated on 2026-12-09
+Last updated on 2026-12-10
