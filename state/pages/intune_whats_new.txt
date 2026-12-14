@@ -17,6 +17,10 @@ For new information about Windows Autopilot solutions, see:
 Windows Autopilot device preparation: What's new
 Windows Autopilot: What's new
 You can use RSS to be notified when this page is updated. For more information, see How to use the docs.
+Week of December 7, 2026
+Advanced capabilities (formerly "Microsoft Intune Suite")
+New Remote Help for Windows attended version available
+Remote Help for Windows version 5.2.1284.0 for attended support is now available. This release includes stability and user experience improvements.
 Week of November 30, 2026
 Install available declarative VPP and LOB apps in Company Portal
 The iOS/iPadOS Company Portal app now supports apps managed through declarative device management (DDM) and assigned as Available for enrolled devices, including both Apple volume-purchased (VPP) apps and line-of-business (LOB) apps. Admins can assign these apps to user groups so users can choose and install them from the Apps tab on their enrolled iPhone or iPad.
@@ -221,7 +225,6 @@ Week of October 19, 2026
 Unlimited licenses for Apple volume purchase program (VPP) apps
 You can now assign VPP apps with unlimited licenses from Apple Business and Apple School Manager, making it easier to deploy apps across your organization without managing license quantities.
 Week of October 12, 2026
-Advanced capabilities (formerly "Microsoft Intune Suite")
 New Remote Help for Windows version available
 Remote Help for Windows version 5.2.1210.0 is now available. This release includes stability and observability improvements.
 Week of October 5, 2026
@@ -992,4 +995,4 @@ Was this page helpful?
 Need help with this topic?
 Want to try using Ask Learn to clarify or guide you through this topic?
 Additional resources
-Last updated on 2026-12-08
+Last updated on 2026-12-09
