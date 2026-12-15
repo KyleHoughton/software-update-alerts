@@ -1,3 +1,4 @@
+Documentation index: https://learn.microsoft.com/llms.txt
 Table of contents Exit editor mode
 Ask Learn Ask Learn
 Reading mode Table of contents Read in English Add Add to Plans Edit Copy Markdown Print
