@@ -26,6 +26,7 @@ Veeam Backup & Replication 13.0.1
 Veeam Backup & Replication 13
 Veeam Software Appliance
 Veeam Backup & Replication 12 Releases
+Veeam Backup & Replication 12.3.2 P5
 Veeam Backup & Replication 12.3.2 P4
 Veeam Backup & Replication 12.3.2 P3
 Veeam Backup & Replication 12.3.2 P2
