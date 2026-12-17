@@ -9,10 +9,6 @@ Now you’re less likely to miss what’s been brewing in our knowledge base wit
 Oops! Something went wrong.
 Please, try again later.
 This KB article lists all versions of Veeam Backup & Replication and their respective build numbers.
-For more information on downloading the latest version of Veeam Backup & Replication, visit:
-My Account Portal - Product Downloads
-Latest Downloads Page
-Veeam Backup & Replication — What's New PDF
 Veeam Backup & Replication 13 Releases
 Veeam Backup & Replication 13.2
 Veeam Backup & Replication 13.1.2

@@ -18,6 +18,11 @@ For new information about Windows Autopilot solutions, see:
 Windows Autopilot device preparation: What's new
 Windows Autopilot: What's new
 You can use RSS to be notified when this page is updated. For more information, see How to use the docs.
+Week of December 14, 2026
+Device management
+Report tenant-wide eSIM profile status with Microsoft Graph (beta)
+You can use Microsoft Graph beta to retrieve read-only eSIM profile status across your Microsoft Intune tenant for bulk reporting and export. Profile details include identifiers, installation states, and reported download or installation errors.
+Use GET /deviceManagement/deviceESimStatuses to list device status objects. Each object contains an eSimProfiles collection for that device. The API doesn't create, update, or delete eSIM profiles.
 Week of December 7, 2026
 Advanced capabilities (formerly "Microsoft Intune Suite")
 New Remote Help for Windows attended version available
@@ -139,7 +144,6 @@ Increase Intune management agent check-ins on macOS
 Microsoft Intune now increases check-in frequency for the Intune management agent on newly enrolled macOS devices. During onboarding, the agent checks every three minutes for 15 minutes and then every 15 minutes for two hours. This helps apps, scripts, and related assignments reach devices sooner without admin or user action.
 After enrollment, the regular Intune management agent check-in cadence changes from about eight hours to one hour. Service-controlled hourly check-ins help deliver newly assigned apps, scripts, and dynamic-group updates sooner, without admin or user action.
 For more information, see Common questions, answers, and scenarios with policies and profiles in Microsoft Intune.
-Device management
 Maintenance windows for operating system and driver updates on Windows
 Microsoft Intune now supports maintenance windows for operating system and driver updates on Windows devices. You can choose which update operations run during a window and configure its start date, time, duration, and repeat schedule. To create a profile, go to Devices > Manage devices > Maintenance windows > Create profile. These controls help you schedule update activity during planned maintenance periods.
 For more information, see Policy CSP - Update.
@@ -996,4 +1000,4 @@ Was this page helpful?
 Need help with this topic?
 Want to try using Ask Learn to clarify or guide you through this topic?
 Additional resources
-Last updated on 2026-12-09
+Last updated on 2026-12-16

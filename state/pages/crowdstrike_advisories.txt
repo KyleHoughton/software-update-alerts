@@ -1,5 +1,5 @@
 Skip to Main Content
-NemesIIS Exploitation: What We're Seeing and What to Do Right Now Watch webinar
+NemesIIS Exploitation: What We're Seeing and What to Do Right Now
 Experienced a breach?
 Latest Innovations
 Cross-Domain Detection & Response
