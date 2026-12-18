@@ -57,7 +57,7 @@ Customer Stories
 2026 Global Threat Report
 2026 Threat Hunting Report New
 AI Security Hub
-Critical CVE Resource Center
+Critical Vulnerability Resources
 Training & Education
 CrowdStrike University
 Cybersecurity 101
