@@ -9,6 +9,10 @@ Summarize this article for me
 This article lists recent features added for Microsoft Sentinel, and new features in related services that provide an enhanced user experience in Microsoft Sentinel. For new features related to unified security operations in the Defender portal, see What's new in Microsoft Defender XDR.
 The listed features were released in the last six months. For information about earlier features delivered, see our Tech Community blogs.
 For information about feature availability in US Government clouds, see the Microsoft Sentinel tables in Cloud feature availability for US Government customers.
+Export Lower Defender data costs recommendations to Excel
+Stop duplicate ingestion one Defender XDR table at a time
+You can now download your Lower Defender data costs recommendations as one Excel file. The file lists each analytics rule, workbook, and Logic App playbook that uses a Microsoft Defender XDR table, with its migration status and the reason a rule can't migrate yet. Use it to plan the work for multiple tables and workspaces and to track your progress. For more information, see Export your recommendations to Excel.
+You can now stop streaming a single Microsoft Defender XDR table to Log Analytics from the table's retention settings, as soon as the content that uses that table is updated. You no longer need to wait until the content for every table is ready. The data stays available in Advanced Hunting for its included retention period. For more information, see Stop duplicate ingestion for one Defender XDR table.
 SAP solution pricing for ISOC customers
 As part of ISOC benefit, the SAP solution for Sentinel is now included at no additional cost for active SAP production SIDs, making it easier to cover your full SAP landscape, including development, test, and QA systems. Learn about Microsoft Sentinel solutions for SAP and SAP applications solution pricing. For when this change takes effect and for more details, see the Microsoft Ignite announcement.
 Detect use of vulnerable SAP BTP custom apps (Preview)
@@ -338,4 +342,4 @@ Was this page helpful?
 Need help with this topic?
 Want to try using Ask Learn to clarify or guide you through this topic?
 Additional resources
-Last updated on 2026-11-16
+Last updated on 2026-12-21
