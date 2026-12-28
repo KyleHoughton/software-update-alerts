@@ -4,15 +4,15 @@ Ask Learn Ask Learn
 Reading mode Table of contents Read in English Add Add to Plans Edit Copy Markdown Print
 Access to this page requires authorization. You can try signing in or changing directories.
 Access to this page requires authorization. You can try changing directories.
-What's new in Microsoft Defender for Identity
+What's new in identity security
 Summarize this article for me
-This article is updated frequently to let you know what's new in the latest releases of Microsoft Defender for Identity.
+Find the latest identity security features and updates in Microsoft Defender.
 What's new scope and references
-Defender for Identity releases are deployed gradually to customer organizations. If you don't see a feature documented here in your organization yet, check back later for the update.
+Identity security updates are deployed gradually to customer organizations. If you don't see a feature documented here in your organization yet, check back later for the update.
 For more information, see also:
-What's new in Microsoft Defender XDR
-What's new in Microsoft Defender for Endpoint
-What's new in Microsoft Defender for Cloud Apps
+What's new in Microsoft Defender
+What's new in endpoint security
+What's new in SaaS security
 For updates about versions and features released six months ago or earlier, see the What's new archive for Microsoft Defender for Identity.
 Sensor v3.x activation without Defender for Endpoint is now supported in government clouds
 The known limitation announced in the October 2026 update is now resolved for government cloud environments. For more information, see Activate the Defender for Identity sensor.
