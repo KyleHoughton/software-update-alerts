@@ -1,11 +1,11 @@
 {
- "last_report_slot": "2026-12-29 morning",
- "last_run": "2026-12-29T12:19:10.523650+00:00",
+ "last_report_slot": "2026-12-29 evening",
+ "last_run": "2026-12-29T21:55:39.588097+00:00",
  "sources": {
   "azure_status": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "azure-storage-experiencing-issues-across-multiple-regions"
    ]
@@ -13,7 +13,7 @@
   "azure_updates": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "577515",
     "575111",
@@ -246,7 +246,7 @@
   "bloodhound": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "429108267",
     "434131505",
@@ -272,10 +272,14 @@
   "cisa_kev": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "CVE-2026-80325",
     "CVE-2026-80326",
+    "CVE-2026-161211",
+    "CVE-2026-52728",
+    "CVE-2020-15175",
+    "CVE-2026-149358",
     "CVE-2026-152654",
     "CVE-2026-139968",
     "CVE-2026-155261",
@@ -2151,7 +2155,7 @@
   "commvault_advisories": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "commvault_advisories:8b8d43615f95",
     "commvault_advisories:6832850d4c91"
@@ -2160,15 +2164,16 @@
   "crowdstrike_advisories": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
-    "crowdstrike_advisories:e53a0880a470"
+    "crowdstrike_advisories:e53a0880a470",
+    "crowdstrike_advisories:5286d8c1340f"
    ]
   },
   "entra_whats_new": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "entra_whats_new:4e34be33db5b",
     "entra_whats_new:2c7f1076e52d"
@@ -2177,7 +2182,7 @@
   "exchange_builds": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "exchange_builds:213ed5450d5d",
     "exchange_builds:ebda1bb9ddff",
@@ -2187,7 +2192,7 @@
   "fortinet_psirt": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://fortiguard.fortinet.com/psirt/FG-IR-26-210",
     "https://fortiguard.fortinet.com/psirt/FG-IR-26-224",
@@ -2271,7 +2276,7 @@
   "intune_whats_new": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "intune_whats_new:4b3e4b1e237a",
     "intune_whats_new:cadd2d3aacaf",
@@ -2291,7 +2296,7 @@
   "kemp_release_notes": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://docs.progress.com/bundle/release-notes_loadmaster-7-2-63-3/page/Introduction.html",
     "https://docs.progress.com/bundle/release-notes_loadmaster-7-2-63-2/page/Introduction.html",
@@ -2351,7 +2356,7 @@
   "kemp_vulnerabilities": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://community.progress.com/s/article/LoadMaster-Critical-Security-Bulletin-July-2026-CVE-2026-59686-CVE-2026-59687-CVE-2026-59688-CVE-2026-59689-CVE-2026-59690",
     "https://community.progress.com/s/article/LoadMaster-Critical-Security-Bulletin-June-2026-CVE-2026-8037-CVE-2026-33691",
@@ -2372,7 +2377,7 @@
   "m365_roadmap": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "536580",
     "527834",
@@ -4962,7 +4967,7 @@
   "mde_whats_new": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "mde_whats_new:301b4e98104c",
     "mde_whats_new:63b3651ab407",
@@ -4970,13 +4975,14 @@
     "mde_whats_new:2c7f1076e52d",
     "mde_whats_new:e0995b2a23d9",
     "mde_whats_new:619581e73a09",
-    "mde_whats_new:138108aeb7c4"
+    "mde_whats_new:138108aeb7c4",
+    "mde_whats_new:2c886287dc2e"
    ]
   },
   "mdi_whats_new": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "mdi_whats_new:6b0a9864ecda",
     "mdi_whats_new:2c7f1076e52d",
@@ -4986,13 +4992,8 @@
   "msrc": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
-    "CVE-2026-78523",
-    "CVE-2026-80074",
-    "CVE-2026-80077",
-    "CVE-2026-80083",
-    "CVE-2026-80093",
     "CVE-2026-81349",
     "CVE-2026-81356",
     "CVE-2026-81376",
@@ -5123,7 +5124,6 @@
     "CVE-2026-69403",
     "CVE-2026-69373",
     "CVE-2026-69374",
-    "CVE-2026-69386",
     "CVE-2026-69388",
     "CVE-2026-69393",
     "CVE-2026-69396",
@@ -5180,7 +5180,6 @@
     "CVE-2026-69597",
     "CVE-2026-69602",
     "CVE-2026-69611",
-    "CVE-2026-69617",
     "CVE-2026-69616",
     "CVE-2026-69630",
     "CVE-2026-69610",
@@ -5189,7 +5188,6 @@
     "CVE-2026-69881",
     "CVE-2026-69680",
     "CVE-2026-69817",
-    "CVE-2026-69720",
     "CVE-2026-69821",
     "CVE-2026-69715",
     "CVE-2026-69682",
@@ -5988,6 +5986,27 @@
     "CVE-2026-65675",
     "CVE-2026-54981",
     "CVE-2026-68804",
+    "CVE-2026-69307",
+    "CVE-2026-69522",
+    "CVE-2026-61930",
+    "CVE-2026-50332",
+    "CVE-2026-50400",
+    "CVE-2026-50357",
+    "CVE-2026-50414",
+    "CVE-2026-57095",
+    "CVE-2026-122505",
+    "CVE-2026-122560",
+    "CVE-2026-119856",
+    "CVE-2026-119872",
+    "CVE-2026-69898",
+    "CVE-2026-83830",
+    "CVE-2026-87709",
+    "CVE-2026-69386",
+    "CVE-2026-69617",
+    "CVE-2026-69720",
+    "CVE-2026-62703",
+    "CVE-2026-62701",
+    "CVE-2018-8256",
     "CVE-2026-122920",
     "CVE-2026-69918",
     "CVE-2026-70127",
@@ -12039,35 +12058,19 @@
     "CVE-2026-65787",
     "CVE-2026-66804",
     "CVE-2026-61938",
-    "CVE-2026-49800",
-    "CVE-2026-62694",
-    "CVE-2026-69307",
-    "CVE-2026-91728",
-    "CVE-2026-91745",
-    "CVE-2026-56172",
-    "CVE-2026-68880",
-    "CVE-2026-69522",
-    "CVE-2026-61930",
-    "CVE-2026-62688",
-    "CVE-2026-62755",
-    "CVE-2026-50332",
-    "CVE-2026-50400",
-    "CVE-2026-50357",
-    "CVE-2026-50375",
-    "CVE-2026-50414",
-    "CVE-2026-57095"
+    "CVE-2026-49800"
    ]
   },
   "netwrix_advisories": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": []
   },
   "nvd": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "CVE-2026-133448",
     "CVE-2026-100019",
@@ -12173,7 +12176,11 @@
     "CVE-2026-160618",
     "CVE-2026-160619",
     "CVE-2026-160620",
-    "CVE-2026-161359"
+    "CVE-2026-161359",
+    "CVE-2026-157776",
+    "CVE-2026-157844",
+    "CVE-2026-161710",
+    "CVE-2026-161720"
    ]
   },
   "oi_active_roles": {
@@ -12184,7 +12191,7 @@
   "oi_cloud_status": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://status.cloud.oneidentity.com/incidents/y4g3mk5dv866",
     "https://status.cloud.oneidentity.com/incidents/rcypvnw41wln",
@@ -12234,7 +12241,7 @@
   "pingcastle": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "282582254",
     "483478699",
@@ -12252,13 +12259,13 @@
   "proofpoint_advisories": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": []
   },
   "quest_change_auditor": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://support.quest.com/change-auditor/lifecycle",
     "https://support.quest.com/product-notification/noti-00002043",
@@ -12308,18 +12315,18 @@
   "quest_gpoadmin": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
+    "https://support.quest.com/gpoadmin/lifecycle",
     "https://support.quest.com/product-notification/noti-00002046",
     "https://support.quest.com/download-install-detail/6149337",
-    "https://support.quest.com/download/downloads?id=6146576",
-    "https://support.quest.com/gpoadmin/lifecycle"
+    "https://support.quest.com/download/downloads?id=6146576"
    ]
   },
   "quest_identity_defense": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://support.quest.com/product-notification/noti-00000628",
     "https://support.quest.com/download/downloads?id=6145104",
@@ -12337,7 +12344,7 @@
   "quest_migrator_pro_ad": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://support.quest.com/download/downloads?id=6146718",
     "https://support.quest.com/download/downloads?id=6146719",
@@ -12347,7 +12354,7 @@
   "quest_odm": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://support.quest.com/download/downloads?id=6144621",
     "https://support.quest.com/download/downloads?id=6116919",
@@ -12401,7 +12408,7 @@
   "quest_rmad": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://support.quest.com/download-install-detail/6128047",
     "https://support.quest.com/download-install-detail/6137648",
@@ -12412,7 +12419,7 @@
   "quest_rmad_dre": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://support.quest.com/download-install-detail/6148787",
     "https://support.quest.com/product-notification/noti-00002034",
@@ -12430,7 +12437,7 @@
   "quest_rmad_fe": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "https://support.quest.com/product-notification/noti-00002034",
     "https://support.quest.com/download-install-detail/6148786",
@@ -12448,7 +12455,7 @@
   "sentinel_whats_new": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "sentinel_whats_new:2c7f1076e52d",
     "sentinel_whats_new:37f5ad2a036b"
@@ -12462,7 +12469,7 @@
   "sql_server": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "sql_server:cda99787d2dd",
     "sql_server:80f346901dd3"
@@ -12471,7 +12478,7 @@
   "veeam_vbr_builds": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "veeam_vbr_builds:34609f1f718a",
     "veeam_vbr_builds:5d0f0aa7ad43",
@@ -12481,7 +12488,7 @@
   "windows_server": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": [
     "windows_server:7dba35fb8980",
     "windows_server:65270286c993",
@@ -12492,7 +12499,7 @@
   "yubico_advisories": {
    "fails": 0,
    "initialised": true,
-   "last_ok": "2026-12-29T12:19:10.523650+00:00",
+   "last_ok": "2026-12-29T21:55:39.588097+00:00",
    "seen": []
   }
  }

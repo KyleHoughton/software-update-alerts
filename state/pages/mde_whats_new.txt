@@ -40,6 +40,8 @@ Embedded offboarding with the Defender deployment tool for Windows
 As with embedded onboarding, a key is required to run the tool, you can set an expiry date for the package, and you can download the package as an .exe or .zip file. Track the offboarding packages you create on the Deployment packages page. For more information, see Offboard devices by using the Defender deployment tool.
 Build 101.26092.0012
 Release version 20.126092.12.0 released: See enhancements and features for this release.
+Contain IP addresses of undiscovered devices
+IP containment (Contain IP) is now generally available. As part of automatic attack disruption, Defender for Endpoint contains IP addresses associated with devices that are undiscovered or not onboarded. Onboarded devices block incoming and outgoing traffic with the contained IP address to help prevent attackers from spreading attacks to other devices.
 Local AI agent discovery on Windows and macOS
 Discover supported local AI agents and their configured MCP servers on onboarded Windows and macOS devices, and investigate them in the AI agent inventory and advanced hunting. Windows requires Microsoft Defender Antivirus platform version 4.18.26090.9 (2609) or later. macOS requires Microsoft Defender for Endpoint version 101.26072.0017 or later. Discovery in WSL remains in preview. See the discovery prerequisites and support matrix.
 Antivirus audit mode for Linux
